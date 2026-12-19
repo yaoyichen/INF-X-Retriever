@@ -1,7 +1,7 @@
 # BRIGHT long-document update: Chunk-Max
 
-Validated: **2026-10-09**. Status: **self-reported, pending submission**.
-This page does not claim official acceptance or a new leaderboard rank.
+Validated: **2026-10-09**. Status: **accepted by the official BRIGHT leaderboard
+on 2026-10-14; ranked #1 on the long-document track**.
 
 ## Primary result
 
@@ -49,7 +49,8 @@ Download the [complete score archive (ZIP, approximately 8.3 MiB)](../results/br
 It includes all eight score files, the validation report, method metadata, and
 the standalone validator. [Archive SHA-256](../results/bright-long-chunkmax/SHA256SUMS)
 and [artifact index](../results/bright-long-chunkmax/README.md) are also provided.
-These are self-reported artifacts, not an official leaderboard acceptance.
+These artifacts back the result accepted by the official BRIGHT leaderboard
+on 2026-10-14 (displayed as 60.9, Rank 1).
 
 ```bash
 pip install datasets pytrec_eval

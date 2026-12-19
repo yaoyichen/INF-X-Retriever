@@ -2,7 +2,8 @@
 
 **INF-X-Retriever + Chunk-Max · Recall@1 × 100: 60.9635**
 
-Validated October 9, 2026. **Self-reported; pending submission and acceptance.**
+Validated October 9, 2026. **Accepted by the official BRIGHT leaderboard on
+October 14, 2026; long-document Rank 1 (60.9 displayed).**
 This updates the long-document configuration only, not the short-document result.
 
 ## Downloads
